@@ -8,7 +8,8 @@
 * [[Syllabus]]
 * [[Grading]]
 * [[Expectations and Policies]]
-* [Data Sets](https://github.com/bio304-class/bio304-fall2017/tree/master/datasets)
+
+
 
 ## R Cheat Sheets
 
@@ -19,7 +20,14 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [dplyr Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/data-transformation.pdf)
 * [R Markdown Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/rmarkdown-2.0.pdf)
 
-## Lecture notes
+
+## Bio 304 Resources
+
+* [Exemplar Data Sets](https://github.com/bio304-class/bio304-course-notes/tree/master/datasets)
+* [Bio 304 Workbook](https://bio304-class.github.io/bio304-book/)
+
+
+## Lecture notes and assignments
 
 * [[Lecture 1: Introduction]]
 
