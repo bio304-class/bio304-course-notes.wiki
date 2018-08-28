@@ -1,5 +1,5 @@
 
-* [Slides: Lecture 1](https://github.com/bio304-class/bio304-fcourse-notes/raw/master/slides/intro-lecture.pdf)
+* [Slides: Lecture 1](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/intro-lecture.pdf)
 * [Data Story: The Titanic](https://bio304-class.github.io/bio304-book/data-story-women-and-children-first-on-the-titanic.html)
 
 
