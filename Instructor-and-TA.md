@@ -6,4 +6,3 @@
 
 * **Undegraduate Teaching Assistant**: Paul Wang, Bio Major, '19
   - email: paul.z.wang@duke.edu
-  - phone: XXX-XXX-XXXX
