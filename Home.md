@@ -21,4 +21,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 
 ## Lecture notes
 
+* [[Lecture 1: Introduction]]
 
