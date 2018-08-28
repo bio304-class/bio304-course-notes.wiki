@@ -4,5 +4,5 @@
   - phone: 919-613-8159
   - office: FFSC 4103
 
-* **Undegraduate Teaching Assistant**: Paul Wang, Bio Major, '19
+* **Undergraduate Teaching Assistant**: Paul Wang, Bio Major, '19
   - email: paul.z.wang@duke.edu
