@@ -30,4 +30,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 ## Lecture notes and assignments
 
 * [[Lecture 1: Introduction]]
+* [[Lecture 2: Getting started with R and RStudio]]
 
