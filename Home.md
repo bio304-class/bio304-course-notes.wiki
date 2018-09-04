@@ -25,6 +25,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 
 * [Exemplar Data Sets](https://github.com/bio304-class/bio304-course-notes/tree/master/datasets)
 * [Bio 304 Workbook](https://bio304-class.github.io/bio304-book/)
+* R Markdown template for assignments -- [homework-template.Rmd](https://raw.githubusercontent.com/bio304-class/bio304-course-notes/master/homework-template.Rmd)
 
 
 ## Lecture notes and assignments
