@@ -22,3 +22,7 @@
 
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/bio304-class/bio304-course-notes/master/homework-template.Rmd)
 
+## Reading
+
+  - Read Chapter 3 in [R for Data Science](http://r4ds.had.co.nz/)
+
