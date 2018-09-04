@@ -31,4 +31,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 
 * [[Lecture 1: Introduction]]
 * [[Lecture 2: Getting started with R and RStudio]]
+* [[Lecture 3: Data structures in R]]
 
