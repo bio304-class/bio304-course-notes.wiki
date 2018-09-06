@@ -7,6 +7,8 @@
 
 ## In class activities
 
+* [Slides: ggplot2 overview](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/ggplot-intro-slides.pdf)
+
 * [Introduction to ggplot2](https://bio304-class.github.io/bio304-book/introduction-to-ggplot2.html) 
     -- Read sections 6.1 -- 6.14
 
