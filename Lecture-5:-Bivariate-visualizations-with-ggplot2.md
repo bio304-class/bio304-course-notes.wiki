@@ -22,6 +22,8 @@
 -->
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/bio304-class/bio304-course-notes/master/homework-template.Rmd)
 
+* [Problem Set 01](https://bio304-class.github.io/bio304-assignments/problem-set-01.html), due 18 September 2018 by 4:40pm
+
 
 ## Debugging tips
 
