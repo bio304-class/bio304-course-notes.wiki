@@ -8,6 +8,7 @@
 * [[Syllabus]]
 * [[Grading]]
 * [[Expectations and Policies]]
+* [[Getting help]]
 
 
 
