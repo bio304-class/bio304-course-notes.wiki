@@ -7,7 +7,7 @@
 ## In class activities
 
 * [Slides: Introduction to dplyr](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-dplyr.pdf)
-* [Workbook: Introduction to dplyr](https://bio304-class.github.io/bio304-fall2017/dplyr-intro.html)
+* [Workbook: Introduction to dplyr](https://bio304-class.github.io/bio304-book/introduction-to-the-dplyr-package.html)
 
 ## Assignment
 
