@@ -36,4 +36,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 3: Data structures in R]]
 * [[Lecture 4: Introduction to ggplot2]]
 * [[Lecture 5: Bivariate visualizations with ggplot2]]
+* [[Lecture 6: Manipulating data with dplyr]]
 
