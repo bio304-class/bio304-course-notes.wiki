@@ -6,7 +6,7 @@
 ## In class activities
 
 * [Slides: Data wrangling](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-data-wrangling.pdf)
-* [Workbook: Data wrangling, Part I](https://bio304-class.github.io/bio304-book/data-wrangling-part-i.html#merging-data-frames)
+* [Workbook: Data wrangling, Part I](https://bio304-class.github.io/bio304-book/data-wrangling-part-i.html)
 
 
 ## Assignment
