@@ -6,7 +6,7 @@
 
 
 ## In class activities
-
+* [Slides: Heat maps](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-heat-maps.pdf)
 * [Workbook: Data wrangling, Part II](https://bio304-class.github.io/bio304-book/data-wrangling-part-ii.html)
 
 
