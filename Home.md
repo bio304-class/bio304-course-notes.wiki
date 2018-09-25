@@ -38,4 +38,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 5: Bivariate visualizations with ggplot2]]
 * [[Lecture 6: Manipulating data with dplyr]]
 * [[Lecture 7: Data wrangling]]
+* [[Lecture 8: Data wrangling II]]
 
