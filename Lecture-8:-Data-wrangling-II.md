@@ -2,8 +2,6 @@
 
 * Learn how to interpret and create heat map visualizations
 * Further develop your ability to reshape and filter data using `dplyr` and `tidyr`
-* Learn how to clean, restructure, merge, and tidy large data sets using R packages including `dplyr` and `tidyr`
-
 
 ## In class activities
 * [Slides: Heat maps](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-heat-maps.pdf)
