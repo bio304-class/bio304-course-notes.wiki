@@ -4,7 +4,7 @@
 * Learn how to use control flow statements like `if-else`, `for` loops, etc
 
 ## In class activities
-* [Workbook: Functions and control flow](https://bio304-class.github.io/bio304-book/data-wrangling-part-ii.html)
+* [Workbook: Functions and control flow statements](https://bio304-class.github.io/bio304-book/functions-and-control-flow-statements.html)
 
 
 ## Assignment
