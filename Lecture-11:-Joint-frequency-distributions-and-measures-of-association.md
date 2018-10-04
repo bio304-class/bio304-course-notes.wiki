@@ -12,7 +12,7 @@
 
 ## Assignment
 
-* None today
+* None today, but see in class exercises
 
 
 ## Reading
