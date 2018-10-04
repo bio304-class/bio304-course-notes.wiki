@@ -41,4 +41,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 8: Data wrangling II]]
 * [[Lecture 9: Functions and control flow]]
 * [[Lecture 10: Frequency distributions and descriptive stats]]
+* [[Lecture 11: Joint frequency distributions and measures of association]]
 
