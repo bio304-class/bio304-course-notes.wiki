@@ -5,7 +5,7 @@
 ## In class activities
 
 * [Workbook: Introduction to probability](https://bio304-class.github.io/bio304-book/introduction-to-probability.html)
-
+* [Slides: Introduction to probability](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-probability.pdf)
 
 
 ## Assignment
