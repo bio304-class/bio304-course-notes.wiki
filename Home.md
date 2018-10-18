@@ -44,4 +44,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 11: Joint frequency distributions and measures of association]]
 * [[Lecture 12: Joint frequency distributions and measures of association II]]
 * [[Lecture 13: Introduction to probability]]
+* [[Lecture 14: Introduction to sampling distributions I]]
 
