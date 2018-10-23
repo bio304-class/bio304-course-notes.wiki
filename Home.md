@@ -11,7 +11,6 @@
 * [[Getting help]]
 
 
-
 ## R Cheat Sheets
 
 The folks who develop R Studio provide a number of very useful [R related Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/) to help you recall useful functions.  I'm going to highlight the most useful ones here:
@@ -45,4 +44,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 12: Joint frequency distributions and measures of association II]]
 * [[Lecture 13: Introduction to probability]]
 * [[Lecture 14: Introduction to sampling distributions I]]
+* [[Lecture 15: Introduction to sampling distributions II]]
 

@@ -6,7 +6,7 @@
 ## In class activities
 
 * Rice grain sampling experiment
-* [Workbook: Introduction to sampling distributions](https://bio304-class.github.io/bio304-book/introduction-to-sampling-distributions.html)
+* [Workbook: Introduction to sampling distributions](https://bio304-class.github.io/bio304-book/introduction-to-sampling-distributions-part-i.html)
 
 
 ## Assignment
