@@ -5,7 +5,7 @@
 
 ## In class activities
 
-* [Hypothesis tests, slides](https://github.com/bio304-class/bio304-fall2017/raw/master/slides/hypothesis-testing.pdf)
+* [Hypothesis tests, slides](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-hypothesis-testing.pdf)
 
 
 * [Workbook: Introduction to hypothesis testing](https://bio304-class.github.io/bio304-book/introduction-to-hypothesis-testing.html)
