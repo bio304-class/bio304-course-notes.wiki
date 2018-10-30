@@ -46,4 +46,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 14: Introduction to sampling distributions I]]
 * [[Lecture 15: Introduction to sampling distributions II]]
 * [[Lecture 16: Applying sampling distributions]]
+* [[Lecture 17: Introduction to hypothesis testing]]
 
