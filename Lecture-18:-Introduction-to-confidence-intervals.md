@@ -7,7 +7,7 @@
 * [Confidence intervals, slides](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-confidence-intervals.pdf)
 
 
-* [Workbook: Introduction to hypothesis testing](https://bio304-class.github.io/bio304-book/introduction-to-confidence-intervas.html)
+* [Workbook: Introduction to confidence intervals](https://bio304-class.github.io/bio304-book/introduction-to-confidence-intervals.html)
 
 
 ## Assignment
