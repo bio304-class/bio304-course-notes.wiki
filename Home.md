@@ -48,4 +48,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 16: Applying sampling distributions]]
 * [[Lecture 17: Introduction to hypothesis testing]]
 * [[Lecture 18: Introduction to confidence intervals]]
+* [[Lecture 19: Normal distributions]]
 
