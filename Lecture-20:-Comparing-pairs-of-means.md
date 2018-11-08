@@ -5,7 +5,7 @@
 ## In class activities
 
 
-* [Workbook: Normal distributions](https://bio304-class.github.io/bio304-book/comparing-sample-means.html)
+* [Workbook: Comparing sample means](https://bio304-class.github.io/bio304-book/comparing-sample-means.html)
 
 
 ## Assignment
