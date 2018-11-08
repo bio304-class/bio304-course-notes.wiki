@@ -49,4 +49,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 17: Introduction to hypothesis testing]]
 * [[Lecture 18: Introduction to confidence intervals]]
 * [[Lecture 19: Normal distributions]]
+* [[Lecture 19: Comparing pairs of means]]
 
