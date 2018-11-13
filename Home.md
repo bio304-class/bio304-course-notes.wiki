@@ -50,4 +50,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 18: Introduction to confidence intervals]]
 * [[Lecture 19: Normal distributions]]
 * [[Lecture 20: Comparing pairs of means]]
+* [[Lecture 21: ANOVA]]
 
