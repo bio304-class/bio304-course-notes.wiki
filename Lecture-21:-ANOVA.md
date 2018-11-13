@@ -4,6 +4,8 @@
 
 ## In class activities
 
+* [Slides: ANOVA](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-ANOVA.pdf)
+
 * [Workbook: Analysis of variance](https://bio304-class.github.io/bio304-book/analysis-of-variance.html)
 
 
