@@ -5,6 +5,8 @@
 
 ## In class activities
 
+* [Slides: Repeatability](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-repeatability.pdf)
+
 * [Workbook: Repeatability](https://bio304-class.github.io/bio304-book/analysis-of-variance.html#repeatability)
 
 * [Workbook: Violations of assumptions](https://bio304-class.github.io/bio304-book/violations-of-assumptions.html)
