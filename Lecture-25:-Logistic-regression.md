@@ -6,7 +6,7 @@
 ## In class activities
 
 * [Logistic Regression, slides](https://github.com/bio304-class/bio304-course-notes/raw/master/slides/slides-logistic-regression.pdf)
-* [Introduction to Logistic Regression](https://bio304-class.github.io/bio304-/logistic-regression.html)
+* [Introduction to Logistic Regression](https://bio304-class.github.io/bio304-book/logistic-regression.html)
 
 
 
