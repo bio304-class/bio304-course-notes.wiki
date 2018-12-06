@@ -55,4 +55,5 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 23: Bivariate linear regression]]
 * [[Lecture 24: Multiple regression]]
 * [[Lecture 25: Logistic regression]]
+* [[Lecture 26: Show off your data analysis skills]]
 
